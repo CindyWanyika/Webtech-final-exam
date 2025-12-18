@@ -33,7 +33,7 @@ $payload = [
 
 $ch = curl_init("https://api.paystack.co/transaction/initialize");
 curl_setopt($ch, CURLOPT_HTTPHEADER, [
-  "Authorization: Bearer sk_test_58fb5ba5150077aa3a2ab618f106102ef8367945",
+  "Authorization: Bearer SECRET_KEY",
   "Content-Type: application/json"
 ]);
 curl_setopt($ch, CURLOPT_POST, true);

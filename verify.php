@@ -5,7 +5,7 @@ $reference = $_GET['reference'];
 
 $ch = curl_init("https://api.paystack.co/transaction/verify/$reference");
 curl_setopt($ch, CURLOPT_HTTPHEADER, [
-  "Authorization: Bearer sk_test_58fb5ba5150077aa3a2ab618f106102ef8367945"
+  "Authorization: Bearer SECRET_KEY"
 ]);
 curl_setopt($ch, CURLOPT_RETURNTRANSFER, true);
 
