@@ -1,0 +1,23 @@
+Project Description: Charity Connect
+
+Charity Connect is a web-based platform that connects charitable organizations and community causes with
+individuals who want to support them. The goal of the platform is to make giving easier, more flexible, 
+and more accessible.
+
+The platform supports three types of contributions: cash donations, volunteering, and material donations.
+Donors can browse campaigns and choose how they want to help. Donors are not required to create accounts,
+which reduces friction and protects user privacy.
+
+Cash donations are processed through secure third-party payment APIs. Only minimal transaction information
+is stored to confirm payments and support platform operations. For volunteering and material donations, 
+the platform generates an email template that donors can use to contact organizations directly, allowing 
+coordination without storing donor information.
+
+Organizations are required to create accounts to start and manage campaigns. During registration, 
+organizations provide basic details such as their name, contact email, payout information, and a description
+of their campaign. Each campaign can request funding, volunteers, or material support and includes images to
+provide context. Organizations can log in to create, edit, or delete their campaigns. A small monthly fee 
+is charged to support platform operations.
+
+Charity Connect is built as a minimum viable product with a focus on simplicity, privacy, and future 
+scalability.
